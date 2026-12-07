@@ -14,7 +14,7 @@ POST http://127.0.0.1:8000/api/token/refresh/
 Content-Type: application/json
 
 {
-    "refresh": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NTkzMzU4OSwiaWF0IjoxNzk1MzI4Nzg5LCJqdGkiOiI5NjAxZWE1YzNhMjc0ODFmYWQxNDRiNWQ4NWRkODg1OCIsInVzZXJfaWQiOiIyIn0.SGCV0uPJcjZ3lJok8EdQzqEqilz8RccLabo9jyVX9Hs"
+    "refresh": "YOUR_REFRESH_TOKEN"
 }
 
 
@@ -25,8 +25,7 @@ POST http://127.0.0.1:8000/api/token/verify/
 Content-Type: application/json
 
 {
-    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk1MzMwNjg0LCJpYXQiOjE3OTUzMjg4ODQsImp0aSI6IjYyYzVhMzZiODk5ODQ1YWU4Njc5NjE3MTk5NDZiZDRhIiwidXNlcl9pZCI6IjIifQ.Vp4GU6NCofD1MrYz18Y28uXpGlSourEOJh1kiVZIF0I"
-}
+    "token": "YOUR_ACCESS_TOKEN"
 
 
 
@@ -60,8 +59,8 @@ POST http://127.0.0.1:8000/api/auth/login/
 Content-Type: application/json
 
 {
-    "username": "Vivek",
-    "password": "vivek@civicpulse"
+    "username": "name",
+    "password": "password"
 }
 
 
@@ -69,8 +68,7 @@ Content-Type: application/json
 ### Admin creates Officer
 POST http://127.0.0.1:8000/api/auth/officer/register/
 Content-Type: application/json
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk1Nzk0OTgzLCJpYXQiOjE3OTU3OTMxODMsImp0aSI6IjliOWYxZmU0MjQzMzRjZjJiYzhlZjUwYzU3ZDFiMmI3IiwidXNlcl9pZCI6IjEifQ.xr3Ynl4jngh1v1tnZpY0NM-3NyUdF481tQls6xEx65k
-
+Authorization: Bearer YOUR_ACCESS_TOKEN
 {
     "username": "test_officer_api",
     "email": "officer@example.com",
@@ -87,6 +85,6 @@ POST http://127.0.0.1:8000/api/auth/login/
 Content-Type: application/json
 
 {
-    "username": "test_officer_api",
-    "password": "Officer@123"
+    "username": "name",
+    "password": "password"
 }
